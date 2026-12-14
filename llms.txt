@@ -1,0 +1,11 @@
+# NumberChecker RCS System Checker
+
+The RCS System export adds a third column for the operating system. The [standard RCS export](https://github.com/numberchecker-ai/rcs-checker-api) contains just the phone number and activation status.
+
+- Product: https://numberchecker.ai/products/rcs-system-checker
+- API documentation: https://docs.numberchecker.ai/rcs-system-checker
+- CSV header: number,activated,system
+- Sample data: fictional
+- Results expire 60 days after task creation.
+
+The system value can be empty when RCS is unavailable or when the operating system could not be determined. Read the activation column independently. Preserve the trailing comma in rows with an empty final field.
